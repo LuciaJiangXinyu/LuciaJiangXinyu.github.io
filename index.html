@@ -1,16 +1,460 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Lucia Jiang | Engineering Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Lucia Jiang | Engineering Portfolio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1f2937;
+      background: #ffffff;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* NAVIGATION */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 8%;
+      border-bottom: 1px solid #e5e7eb;
+      position: sticky;
+      top: 0;
+      background: rgba(255,255,255,0.96);
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      font-size: 15px;
+    }
+
+    .nav-links a:hover {
+      opacity: 0.55;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      align-items: center;
+      padding: 80px 8%;
+      background: #f7f8fa;
+    }
+
+    .hero-content {
+      max-width: 850px;
+    }
+
+    .hero-small {
+      font-size: 16px;
+      margin-bottom: 14px;
+      color: #6b7280;
+    }
+
+    .hero h1 {
+      font-size: clamp(48px, 7vw, 88px);
+      line-height: 1.05;
+      margin-bottom: 22px;
+      letter-spacing: -2px;
+    }
+
+    .hero-description {
+      font-size: 21px;
+      max-width: 720px;
+      color: #4b5563;
+      margin-bottom: 35px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #111827;
+      color: white;
+      padding: 13px 22px;
+      border-radius: 6px;
+      margin-right: 12px;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: #111827;
+      border: 1px solid #111827;
+    }
+
+    /* SECTION */
+    section {
+      padding: 90px 8%;
+    }
+
+    .section-title {
+      font-size: 36px;
+      margin-bottom: 45px;
+    }
+
+    /* PROJECTS */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .project-card {
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      overflow: hidden;
+      background: white;
+      transition: 0.25s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    }
+
+    .project-image {
+      height: 220px;
+      background: #e5e7eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    .project-info {
+      padding: 22px;
+    }
+
+    .project-info h3 {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .project-info p {
+      color: #6b7280;
+      margin-bottom: 16px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .tag {
+      font-size: 12px;
+      background: #f3f4f6;
+      padding: 5px 9px;
+      border-radius: 20px;
+    }
+
+    /* ABOUT */
+    .about {
+      background: #111827;
+      color: white;
+    }
+
+    .about-wrapper {
+      max-width: 850px;
+    }
+
+    .about p {
+      font-size: 19px;
+      color: #d1d5db;
+      margin-bottom: 20px;
+    }
+
+    /* SKILLS */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      border: 1px solid #d1d5db;
+      padding: 10px 15px;
+      border-radius: 6px;
+    }
+
+    /* CONTACT */
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      margin: 15px auto 30px;
+      color: #6b7280;
+      max-width: 600px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #6b7280;
+      font-size: 14px;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    /* MOBILE */
+    @media (max-width: 850px) {
+
+      .projects {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        gap: 15px;
+        font-size: 13px;
+      }
+
+      .hero {
+        min-height: 65vh;
+      }
+    }
+
+  </style>
 </head>
 
+
 <body>
-    <h1>Lucia Jiang</h1>
 
-    <p>Applied Science & Human Development and Family Science</p>
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="logo">Lucia Jiang</div>
 
-    <h2>Engineering Portfolio</h2>
+    <div class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 
-    <p>Welcome to my portfolio!</p>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+
+      <div class="hero-small">
+        Engineering Design · Prototyping · Product Development
+      </div>
+
+      <h1>
+        I design, build,<br>
+        and iterate.
+      </h1>
+
+      <p class="hero-description">
+        I'm Lucia Jiang, an Applied Science and Human Development
+        student at UNC-Chapel Hill interested in mechanical design,
+        prototyping, human-centered engineering, and product development.
+      </p>
+
+      <a class="button" href="#projects">
+        View Projects
+      </a>
+
+      <a class="button secondary" href="#about">
+        About Me
+      </a>
+
+    </div>
+  </div>
+
+
+  <!-- PROJECTS -->
+  <section id="projects">
+
+    <h2 class="section-title">Selected Projects</h2>
+
+    <div class="projects">
+
+      <!-- PROJECT 1 -->
+      <div class="project-card">
+
+        <div class="project-image">
+          Add project image here
+        </div>
+
+        <div class="project-info">
+
+          <h3>Jump Rope Prosthetic</h3>
+
+          <p>
+            Designed a custom upper-limb prosthetic attachment
+            allowing a young user to independently hold and rotate
+            a jump rope.
+          </p>
+
+          <div class="tags">
+            <span class="tag">CAD</span>
+            <span class="tag">Onshape</span>
+            <span class="tag">3D Printing</span>
+            <span class="tag">Human-Centered Design</span>
+          </div>
+
+        </div>
+      </div>
+
+
+      <!-- PROJECT 2 -->
+      <div class="project-card">
+
+        <div class="project-image">
+          Add project image here
+        </div>
+
+        <div class="project-info">
+
+          <h3>Automatic Pet Feeder</h3>
+
+          <p>
+            Built an automated feeding system integrating sensors,
+            electronics, and servo actuation to detect and control
+            food dispensing.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Arduino</span>
+            <span class="tag">Sensors</span>
+            <span class="tag">Prototyping</span>
+          </div>
+
+        </div>
+      </div>
+
+
+      <!-- PROJECT 3 -->
+      <div class="project-card">
+
+        <div class="project-image">
+          Add project image here
+        </div>
+
+        <div class="project-info">
+
+          <h3>Adjustable Egg Organizer</h3>
+
+          <p>
+            Developing a space-efficient refrigerator storage system
+            through dimensional constraints, CAD iteration, laser
+            cutting, and prototyping.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Fusion 360</span>
+            <span class="tag">Laser Cutting</span>
+            <span class="tag">Design Iteration</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+
+    <div class="about-wrapper">
+
+      <h2 class="section-title">About Me</h2>
+
+      <p>
+        I am an undergraduate student at the University of North Carolina
+        at Chapel Hill studying Applied Science and Human Development
+        and Family Science.
+      </p>
+
+      <p>
+        I enjoy turning physical problems into tangible solutions —
+        from mechanical mechanisms and CAD models to laser-cut and
+        3D-printed prototypes.
+      </p>
+
+      <p>
+        My work is especially driven by curiosity about how engineering
+        can interact with real human needs.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- SKILLS -->
+  <section id="skills">
+
+    <h2 class="section-title">Tools & Skills</h2>
+
+    <div class="skills">
+
+      <div class="skill">Fusion 360</div>
+      <div class="skill">Onshape</div>
+      <div class="skill">CAD</div>
+      <div class="skill">3D Printing</div>
+      <div class="skill">Laser Cutting</div>
+      <div class="skill">Arduino</div>
+      <div class="skill">MATLAB</div>
+      <div class="skill">Illustrator</div>
+      <div class="skill">Rapid Prototyping</div>
+      <div class="skill">Mechanical Design</div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+
+    <h2 class="section-title">Let's Connect</h2>
+
+    <p>
+      I'm interested in engineering design, product development,
+      prototyping, and hands-on technical opportunities.
+    </p>
+
+    <a class="button"
+       href="mailto:YOUR_EMAIL@EMAIL.COM">
+      Email Me
+    </a>
+
+  </section>
+
+
+  <footer>
+    © 2026 Lucia Jiang · Built with GitHub Pages
+  </footer>
+
 </body>
 </html>
