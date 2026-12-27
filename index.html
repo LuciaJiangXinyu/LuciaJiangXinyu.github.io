@@ -1,460 +1,169 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lucia Jiang's portfolio of psychology, human development, research, education, and human-centered design projects.">
+<title>Lucia Jiang | Research &amp; Design Portfolio</title>
+<style>
+:root{--ink:#26332f;--muted:#54635d;--paper:#faf9f6;--white:#fff;--green:#275b49;--line:#d9dfd8;--tint:#e9efe8;--warm:#eee8df}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}
+a{color:var(--green);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:2px solid var(--green);outline-offset:5px}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.12;letter-spacing:-.035em}h3{font-size:1.18rem;line-height:1.35}p{color:var(--muted)}.wrap{max-width:1180px;margin:auto;padding:0 42px}.top{position:sticky;top:0;background:rgba(250,249,246,.96);border-bottom:1px solid var(--line);z-index:3}.nav{display:flex;min-height:72px;align-items:center;justify-content:space-between;gap:24px}.name{font:600 22px Georgia,serif;color:var(--ink);text-decoration:none;white-space:nowrap}.navlinks{display:flex;gap:25px;flex-wrap:wrap}.navlinks a{font-size:14px;color:var(--ink);text-decoration:none}.navlinks a:hover{color:var(--green);text-decoration:underline}
+.hero{padding:86px 0 68px}.hero-grid{display:grid;grid-template-columns:1.45fr .75fr;gap:64px;align-items:center}.eyebrow{color:var(--green);font-size:13px;font-weight:700;letter-spacing:.08em}.hero h1{font-size:clamp(45px,6.5vw,83px);margin:18px 0 22px;max-width:800px}.hero h1 em{font-weight:400;color:var(--green)}.lead{font-size:19px;line-height:1.65;max-width:700px}.actions{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:white;text-decoration:none;border:1px solid var(--green);padding:12px 19px;font-weight:700;font-size:14px;border-radius:4px}.button.secondary{background:transparent;color:var(--green)}.button:hover{filter:brightness(.88)}
+.profile{padding:27px 0 27px 30px;border-left:1px solid var(--line)}.profile strong{display:block;font-size:13px;letter-spacing:.07em;color:var(--green);margin-bottom:11px}.profile h2{font-size:28px;margin-bottom:11px}.profile p{font-size:15px}.profile hr{border:0;border-top:1px solid var(--line);margin:21px 0}.numbers{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding:23px 0;gap:14px}.number{padding-left:22px;border-left:1px solid var(--line)}.number:first-child{border:0;padding-left:0}.number b{display:block;color:var(--green);font:400 38px Georgia,serif;line-height:1.1;margin-bottom:7px}.number span{font-size:14px;color:var(--muted)}
+section{padding:66px 0}.section-header{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:27px}.section-header h2{font-size:clamp(32px,4vw,48px)}.section-header p{max-width:470px;font-size:15px}.research{background:var(--tint)}.feature{display:grid;grid-template-columns:1fr 1fr;background:var(--white);border:1px solid var(--line);border-radius:6px;overflow:hidden}.feature-info{padding:33px}.feature-info h3{font:400 29px/1.22 Georgia,serif;letter-spacing:-.025em;margin:10px 0 15px}.meta{font-size:13px;font-weight:700;letter-spacing:.025em;color:var(--green)}.feature-info p{margin:0 0 15px}.feature-info a{font-weight:700;font-size:14px}.methods{background:#f5f7f3;padding:32px;border-left:1px solid var(--line)}.methods h3{font-size:16px;margin-bottom:13px}.methods ul{margin:0;padding:0;list-style:none}.methods li{padding:13px 0;border-top:1px solid var(--line);font-size:14px}.methods li:first-child{border:0;padding-top:0}.methods b{display:block;margin-bottom:2px}.methods span{color:var(--muted)}.group{margin:40px 0 0}.group h3{font-size:19px;margin-bottom:17px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.card{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);background:var(--white);padding:25px;border-radius:5px}.card h3{margin:8px 0 10px;font-size:21px}.card p{font-size:15px;margin-bottom:14px}.card .meta{font-size:12px}.card .evidence{color:var(--green);font-size:14px;font-weight:700;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}.card a{font-size:14px;font-weight:700;margin-top:7px}.minor-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.minor{padding:18px 18px 20px;border-top:2px solid var(--line)}.minor h3{font-size:16px;margin-bottom:8px}.minor p{font-size:14px}.about{background:#243e33;color:#fff}.about h2{font-size:44px;margin-bottom:22px}.about p{color:#e1e9e2;font-size:17px;max-width:850px}.about p+p{margin-top:16px}.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.skill{border-top:1px solid var(--line);padding-top:17px}.skill h3{font-size:17px;margin-bottom:8px}.skill p{font-size:15px}.contact{border-top:1px solid var(--line);padding:48px 0}.contact .wrap{display:flex;align-items:center;justify-content:space-between;gap:30px}.contact h2{font-size:35px;margin-bottom:9px}footer{padding:20px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+@media(max-width:850px){.wrap{padding-inline:24px}.hero{padding:55px 0 45px}.hero-grid{grid-template-columns:1fr;gap:28px}.profile{padding:19px 0;border-left:0;border-top:1px solid var(--line)}.profile hr{margin:14px 0}.feature{grid-template-columns:1fr}.methods{border-left:0;border-top:1px solid var(--line)}.section-header{align-items:start;flex-direction:column;gap:12px}.minor-grid,.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav{flex-wrap:wrap;padding-block:15px;gap:10px}.navlinks{gap:16px}section{padding:48px 0}}@media(max-width:550px){.wrap{padding-inline:19px}.hero h1{font-size:44px}.lead{font-size:16px}.grid,.minor-grid,.skills-grid{grid-template-columns:1fr}.numbers{gap:8px}.number{padding-left:9px}.number b{font-size:27px}.number span{font-size:12px}.feature-info,.methods,.card{padding:21px}.contact .wrap{align-items:start;flex-direction:column}.navlinks{font-size:13px;gap:11px}.navlinks a{font-size:13px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-  <title>Lucia Jiang | Engineering Portfolio</title>
+.project-details{margin-top:14px;border-top:1px solid var(--line);padding-top:12px;color:var(--green)}
+.project-details summary{display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;font-size:14px;font-weight:700;list-style:none;padding:3px 0}
+.project-details summary::-webkit-details-marker{display:none}
+.project-details summary:hover{text-decoration:underline;text-underline-offset:4px}
+.project-details summary:focus-visible{outline:2px solid var(--green);outline-offset:4px;border-radius:2px}
+.detail-arrow::before{content:"+";font-size:17px;line-height:1}
+.project-details[open] .detail-arrow::before{content:"−"}
+.project-detail-content{padding:13px 0 0}
+.project-detail-content p{margin:0;color:var(--muted);font-size:14px}
 
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      color: #1f2937;
-      background: #ffffff;
-      line-height: 1.6;
-    }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    /* NAVIGATION */
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 24px 8%;
-      border-bottom: 1px solid #e5e7eb;
-      position: sticky;
-      top: 0;
-      background: rgba(255,255,255,0.96);
-      z-index: 10;
-    }
-
-    .logo {
-      font-size: 22px;
-      font-weight: 700;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 30px;
-      font-size: 15px;
-    }
-
-    .nav-links a:hover {
-      opacity: 0.55;
-    }
-
-    /* HERO */
-    .hero {
-      min-height: 75vh;
-      display: flex;
-      align-items: center;
-      padding: 80px 8%;
-      background: #f7f8fa;
-    }
-
-    .hero-content {
-      max-width: 850px;
-    }
-
-    .hero-small {
-      font-size: 16px;
-      margin-bottom: 14px;
-      color: #6b7280;
-    }
-
-    .hero h1 {
-      font-size: clamp(48px, 7vw, 88px);
-      line-height: 1.05;
-      margin-bottom: 22px;
-      letter-spacing: -2px;
-    }
-
-    .hero-description {
-      font-size: 21px;
-      max-width: 720px;
-      color: #4b5563;
-      margin-bottom: 35px;
-    }
-
-    .button {
-      display: inline-block;
-      background: #111827;
-      color: white;
-      padding: 13px 22px;
-      border-radius: 6px;
-      margin-right: 12px;
-      font-weight: 600;
-      transition: 0.2s;
-    }
-
-    .button:hover {
-      transform: translateY(-2px);
-    }
-
-    .button.secondary {
-      background: transparent;
-      color: #111827;
-      border: 1px solid #111827;
-    }
-
-    /* SECTION */
-    section {
-      padding: 90px 8%;
-    }
-
-    .section-title {
-      font-size: 36px;
-      margin-bottom: 45px;
-    }
-
-    /* PROJECTS */
-    .projects {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 25px;
-    }
-
-    .project-card {
-      border: 1px solid #e5e7eb;
-      border-radius: 12px;
-      overflow: hidden;
-      background: white;
-      transition: 0.25s;
-    }
-
-    .project-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
-    }
-
-    .project-image {
-      height: 220px;
-      background: #e5e7eb;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #6b7280;
-      font-size: 14px;
-    }
-
-    .project-info {
-      padding: 22px;
-    }
-
-    .project-info h3 {
-      font-size: 22px;
-      margin-bottom: 8px;
-    }
-
-    .project-info p {
-      color: #6b7280;
-      margin-bottom: 16px;
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-    }
-
-    .tag {
-      font-size: 12px;
-      background: #f3f4f6;
-      padding: 5px 9px;
-      border-radius: 20px;
-    }
-
-    /* ABOUT */
-    .about {
-      background: #111827;
-      color: white;
-    }
-
-    .about-wrapper {
-      max-width: 850px;
-    }
-
-    .about p {
-      font-size: 19px;
-      color: #d1d5db;
-      margin-bottom: 20px;
-    }
-
-    /* SKILLS */
-    .skills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .skill {
-      border: 1px solid #d1d5db;
-      padding: 10px 15px;
-      border-radius: 6px;
-    }
-
-    /* CONTACT */
-    .contact {
-      text-align: center;
-    }
-
-    .contact p {
-      margin: 15px auto 30px;
-      color: #6b7280;
-      max-width: 600px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 30px;
-      color: #6b7280;
-      font-size: 14px;
-      border-top: 1px solid #e5e7eb;
-    }
-
-    /* MOBILE */
-    @media (max-width: 850px) {
-
-      .projects {
-        grid-template-columns: 1fr;
-      }
-
-      .nav-links {
-        gap: 15px;
-        font-size: 13px;
-      }
-
-      .hero {
-        min-height: 65vh;
-      }
-    }
-
-  </style>
+[hidden]{display:none!important}
+.project-link{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px!important;padding-top:12px;border-top:1px solid var(--line);font-weight:700;text-decoration:none}
+.project-link:hover{text-decoration:underline;text-underline-offset:4px}
+.project-link span{font-size:18px}
+.case-page{padding:52px 0 72px;min-height:72vh}
+.back-link{display:inline-block;font-size:14px;font-weight:700;margin-bottom:26px;text-decoration:none}
+.back-link:hover{text-decoration:underline}
+.case-header{max-width:900px;margin-bottom:32px}
+.case-header h1{font-size:clamp(38px,5.5vw,68px);margin:12px 0 18px}
+.case-lead{font-size:19px;max-width:780px}
+.case-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:26px;margin:25px 0 34px;align-items:start}
+.case-story,.case-evidence{background:var(--white);border:1px solid var(--line);border-radius:5px;padding:28px}
+.case-story h2,.case-evidence h2{font:700 18px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;margin:0 0 12px}
+.case-story p{font-size:16px}
+.case-evidence{background:var(--tint)}
+.case-evidence p{font-size:16px;color:var(--green);font-weight:700}
+@media(max-width:700px){.case-page{padding:34px 0 52px}.case-grid{grid-template-columns:1fr;gap:15px}.case-story,.case-evidence{padding:20px}.case-lead{font-size:17px}}
+</style>
 </head>
-
-
 <body>
-
-  <!-- NAVIGATION -->
-  <nav>
-    <div class="logo">Lucia Jiang</div>
-
-    <div class="nav-links">
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
+<header class="top"><nav class="wrap nav" aria-label="Main navigation"><a class="name" href="#">Lucia Jiang</a><div class="navlinks"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav></header>
+<main id="home">
+<section class="hero"><div class="wrap"><div class="hero-grid"><div><p class="eyebrow">PSYCHOLOGY · HUMAN DEVELOPMENT · DESIGN</p><h1>Understanding people.<br><em>Designing solutions.</em></h1><p class="lead">Hi, I'm Lucia Jiang, an undergraduate at UNC–Chapel Hill. I’m interested in how people learn, develop, and interact with their environments—and how research, education, and design can respond to real human needs.</p><div class="actions"><a class="button" href="#projects">View selected projects</a><a class="button" href="#research">Explore my research</a></div></div><aside class="profile" aria-label="Academic background"><strong>ACADEMIC BACKGROUND</strong><h2>University of North Carolina at Chapel Hill</h2><p>Double major in Psychology and Human Development and Family Science (HDFS)</p><hr><p>Minor in Applied Science and Engineering</p><p style="margin-top:10px;">Expected graduation: May 2028</p></aside></div>
+</div></section>
+<section class="research" id="research"><div class="wrap"><div class="section-header"><h2>Research</h2><p>Exploring educational opportunity, psychological development, and the methods we use to study them.</p></div>
+<article class="feature"><div class="feature-info"><p class="meta">PUBLISHED LITERATURE REVIEW · 2025</p><h3>SEL’s Impact on Reducing Psychological Barriers for Low-SES Students</h3><p>Our review examined research on social-emotional learning and the psychological barriers experienced by students from low socioeconomic backgrounds.</p><p><strong>Co-first author.</strong> All six authors contributed equally, as stated in the publication.</p><a href="https://doi.org/10.54254/2753-7064/2024.22500">Read the published paper &rarr;</a></div><div class="methods"><h3>My contributions</h3><ul><li><b>Research development</b><span>Collaboratively formulated research questions, hypotheses, and eligibility criteria.</span></li><li><b>Literature search and screening</b><span>Participated in EBSCO searches and Covidence screening.</span></li><li><b>Evidence synthesis and writing</b><span>Authored Section 3.3 and prepared the content of Tables 2–6, synthesizing eight included studies across five analytical dimensions.</span></li></ul></div></article></div></section>
+<section id="projects"><div class="wrap"><div class="section-header"><h2>Selected projects</h2><p>Projects spanning social research, educational design, quantitative testing, and accessible technology.</p></div>
+<div class="group"><h3>Human development &amp; education</h3><div class="grid">
+<article class="card"><div class="meta">TINDERSPARK CLUB · 2022–2025</div><h3>Rural Teacher Retention Initiative</h3><p>Led a needs assessment involving 72 rural teachers in Jinzhai County, China, and examined the barriers to long-term teacher retention. Developed a proposal and coordinated with charitable and education partners to address identified challenges.</p><div class="evidence">Contributed to a 10% increase in rural teacher compensation.</div><a class="project-link" href="?project=rural-teacher-retention">Click to see more <span aria-hidden="true">&rarr;</span></a></article>
+<article class="card"><div class="meta">TINDERSPARK CLUB · 2023 &amp; 2024</div><h3>Needs-Based Summer Camp Curriculum Design</h3><p>Designed educational experiences around rural children's needs, curiosity, and practical life skills. Helped develop 11 courses across three grade levels and led a nine-member teaching team.</p><div class="evidence">Two five-day camps serving 70+ children.</div><a class="project-link" href="?project=summer-camp-curriculum">Click to see more <span aria-hidden="true">&rarr;</span></a></article>
+</div></div>
+<div class="group"><h3>Experimental testing &amp; human-centered design</h3><div class="grid">
+<article class="card"><div class="meta">UNC–CHAPEL HILL · 2026</div><h3>Trebuchet Design &amp; Experimental Testing</h3><p>Designed and fabricated a prototype, conducted performance tests, and analyzed experimental measurements in Excel to evaluate launch accuracy.</p><div class="evidence">Mean: 0.9934 m &nbsp;|&nbsp; Target: 1.000 m &nbsp;|&nbsp; Relative error: 0.66%</div><a class="project-link" href="?project=trebuchet">Click to see more <span aria-hidden="true">&rarr;</span></a></article>
+<article class="card"><div class="meta">UNC–CHAPEL HILL · 2026</div><h3>Foldable Bedside Laptop Holder</h3><p>Designed a foldable, bed-mounted laptop holder for use in constrained spaces, balancing usability, storage, and structural requirements through a compact clamping and folding mechanism.</p><div class="evidence">Human-centered product design · Space efficiency</div><a class="project-link" href="?project=bedside-laptop-holder">Click to see more <span aria-hidden="true">&rarr;</span></a></article>
+<article class="card"><div class="meta">UNC HELPING HANDS · 2026</div><h3>Jump Rope Assistive Prosthesis</h3><p>Designed and fabricated a 3D-printed assistive attachment using Onshape to help a child with limb difference participate in jump-rope activities.</p><div class="evidence">Assistive technology · Inclusive design</div><a class="project-link" href="?project=jump-rope-prosthesis">Click to see more <span aria-hidden="true">&rarr;</span></a></article>
+<article class="card"><div class="meta">UNC CATCH · 2025</div><h3>Adaptive Toy Modification</h3><p>Adapted toy circuits and fabricated housings for external switches to make play more accessible for children who use wheelchairs.</p><div class="evidence">Accessible play · Electronics · Prototyping</div><a class="project-link" href="?project=adaptive-toy-modification">Click to see more <span aria-hidden="true">&rarr;</span></a></article>
+</div></div>
+<div class="group"><h3>Additional engineering projects</h3><div class="grid">
+<article class="card"><div class="meta">UNC–CHAPEL HILL · 2025</div><h3>Automatic Jump Rope Machine</h3><p>Motorized prototype combining Arduino-controlled motion with CAD and digital fabrication.</p><div class="evidence">Arduino · Mechanism design · Prototyping</div><a class="project-link" href="?project=automatic-jump-rope-machine">Click to see more <span aria-hidden="true">&rarr;</span></a></article>
+<article class="card"><div class="meta">UNC–CHAPEL HILL · 2026</div><h3>Automatic Pet Feeder</h3><p>Sensor-based feeding system using electronics, Arduino, and servo actuation.</p><div class="evidence">Sensors · Electronics · Product design</div><a class="project-link" href="?project=automatic-pet-feeder">Click to see more <span aria-hidden="true">&rarr;</span></a></article>
+</div></div></div></section>
+<section id="about" class="about"><div class="wrap"><h2>About me</h2><p>I'm pursuing Psychology and Human Development and Family Science while maintaining an engineering and design background through my minor. I’m especially interested in understanding how human needs can inform research questions, educational experiences, and better-designed environments and tools.</p><p>Outside my academic projects, I work at UNC's BeAM Makerspace, have served as an undergraduate teaching assistant for APPL 110, and have taught AP Statistics. These experiences have strengthened my ability to communicate technical ideas, collaborate with others, and approach problems from multiple perspectives.</p></div></section>
+<section id="skills"><div class="wrap"><div class="section-header"><h2>Methods &amp; skills</h2></div><div class="skills-grid"><div class="skill"><h3>Research</h3><p>Literature search, screening, coding, evidence synthesis, needs assessment, academic writing, EBSCO, Covidence.</p></div><div class="skill"><h3>Quantitative analysis</h3><p>Statistics, Excel, Python, MATLAB, data visualization, experimental performance testing.</p></div><div class="skill"><h3>Design &amp; fabrication</h3><p>Fusion, Onshape, Tinkercad, Adobe Illustrator, Arduino, 3D printing, laser cutting, electronics.</p></div></div></div></section>
+<section id="contact" class="contact"><div class="wrap"><div><h2>Let's connect</h2><p>I'm interested in undergraduate research opportunities in psychology, human development, and human-centered design.</p></div><a class="button" href="mailto:xinyj@email.unc.edu">Email Lucia</a></div></section>
+</main>
+<main id="project-view" hidden>
+<article class="case-page" data-project="rural-teacher-retention" hidden>
+    <div class="wrap">
+      <a class="back-link" href="./#projects">&larr; Back to selected projects</a>
+      <header class="case-header"><p class="meta">TINDERSPARK CLUB · 2022–2025</p><h1>Rural Teacher Retention Initiative</h1><p class="case-lead">Led a needs assessment involving 72 rural teachers in Jinzhai County, China, and examined the barriers to long-term teacher retention. Developed a proposal and coordinated with charitable and education partners to address identified challenges.</p></header>
+      <div class="case-grid"><section class="case-story"><h2>Project details</h2><p>I led the team in examining teacher turnover and long-term retention challenges in Jinzhai County. Our project proposal was developed in collaboration with the Lions Club and local education authorities, and we also supported the establishment of a dedicated teacher activity room to improve the working environment.</p></section>
+      <aside class="case-evidence"><h2>Project highlight</h2><p>Contributed to a 10% increase in rural teacher compensation.</p></aside></div>
+      <!-- Add project photographs, research materials, diagrams, or data visualizations here. -->
+      <a class="button secondary" href="./#projects">View all projects</a>
     </div>
-  </nav>
-
-
-  <!-- HERO -->
-  <div class="hero">
-    <div class="hero-content">
-
-      <div class="hero-small">
-        Engineering Design · Prototyping · Product Development
-      </div>
-
-      <h1>
-        I design, build,<br>
-        and iterate.
-      </h1>
-
-      <p class="hero-description">
-        I'm Lucia Jiang, an Applied Science and Human Development
-        student at UNC-Chapel Hill interested in mechanical design,
-        prototyping, human-centered engineering, and product development.
-      </p>
-
-      <a class="button" href="#projects">
-        View Projects
-      </a>
-
-      <a class="button secondary" href="#about">
-        About Me
-      </a>
-
+    </article>
+<article class="case-page" data-project="summer-camp-curriculum" hidden>
+    <div class="wrap">
+      <a class="back-link" href="./#projects">&larr; Back to selected projects</a>
+      <header class="case-header"><p class="meta">TINDERSPARK CLUB · 2023 &amp; 2024</p><h1>Needs-Based Summer Camp Curriculum Design</h1><p class="case-lead">Designed educational experiences around rural children's needs, curiosity, and practical life skills. Helped develop 11 courses across three grade levels and led a nine-member teaching team.</p></header>
+      <div class="case-grid"><section class="case-story"><h2>Project details</h2><p>The curriculum included topics such as the logistics of transporting goods and navigating healthcare services. The lessons were intended to broaden children’s understanding of everyday life and society. I coordinated schedules for three grade levels, as well as transportation, accommodation, and meals for the teaching team.</p></section>
+      <aside class="case-evidence"><h2>Project highlight</h2><p>Two five-day camps serving 70+ children.</p></aside></div>
+      <!-- Add project photographs, research materials, diagrams, or data visualizations here. -->
+      <a class="button secondary" href="./#projects">View all projects</a>
     </div>
-  </div>
-
-
-  <!-- PROJECTS -->
-  <section id="projects">
-
-    <h2 class="section-title">Selected Projects</h2>
-
-    <div class="projects">
-
-      <!-- PROJECT 1 -->
-      <div class="project-card">
-
-        <div class="project-image">
-          Add project image here
-        </div>
-
-        <div class="project-info">
-
-          <h3>Jump Rope Prosthetic</h3>
-
-          <p>
-            Designed a custom upper-limb prosthetic attachment
-            allowing a young user to independently hold and rotate
-            a jump rope.
-          </p>
-
-          <div class="tags">
-            <span class="tag">CAD</span>
-            <span class="tag">Onshape</span>
-            <span class="tag">3D Printing</span>
-            <span class="tag">Human-Centered Design</span>
-          </div>
-
-        </div>
-      </div>
-
-
-      <!-- PROJECT 2 -->
-      <div class="project-card">
-
-        <div class="project-image">
-          Add project image here
-        </div>
-
-        <div class="project-info">
-
-          <h3>Automatic Pet Feeder</h3>
-
-          <p>
-            Built an automated feeding system integrating sensors,
-            electronics, and servo actuation to detect and control
-            food dispensing.
-          </p>
-
-          <div class="tags">
-            <span class="tag">Arduino</span>
-            <span class="tag">Sensors</span>
-            <span class="tag">Prototyping</span>
-          </div>
-
-        </div>
-      </div>
-
-
-      <!-- PROJECT 3 -->
-      <div class="project-card">
-
-        <div class="project-image">
-          Add project image here
-        </div>
-
-        <div class="project-info">
-
-          <h3>Adjustable Egg Organizer</h3>
-
-          <p>
-            Developing a space-efficient refrigerator storage system
-            through dimensional constraints, CAD iteration, laser
-            cutting, and prototyping.
-          </p>
-
-          <div class="tags">
-            <span class="tag">Fusion 360</span>
-            <span class="tag">Laser Cutting</span>
-            <span class="tag">Design Iteration</span>
-          </div>
-
-        </div>
-      </div>
-
+    </article>
+<article class="case-page" data-project="trebuchet" hidden>
+    <div class="wrap">
+      <a class="back-link" href="./#projects">&larr; Back to selected projects</a>
+      <header class="case-header"><p class="meta">UNC–CHAPEL HILL · 2026</p><h1>Trebuchet Design &amp; Experimental Testing</h1><p class="case-lead">Designed and fabricated a prototype, conducted performance tests, and analyzed experimental measurements in Excel to evaluate launch accuracy.</p></header>
+      <div class="case-grid"><section class="case-story"><h2>Project details</h2><p>The prototype was modeled using Tinkercad and Adobe Illustrator and fabricated through laser cutting and 3D printing. Performance testing was documented and analyzed in Excel; the final mean of 0.9934 m was achieved under the 80 g test condition.</p></section>
+      <aside class="case-evidence"><h2>Project highlight</h2><p>Mean: 0.9934 m &nbsp;|&nbsp; Target: 1.000 m &nbsp;|&nbsp; Relative error: 0.66%</p></aside></div>
+      <!-- Add project photographs, research materials, diagrams, or data visualizations here. -->
+      <a class="button secondary" href="./#projects">View all projects</a>
     </div>
-
-  </section>
-
-
-  <!-- ABOUT -->
-  <section class="about" id="about">
-
-    <div class="about-wrapper">
-
-      <h2 class="section-title">About Me</h2>
-
-      <p>
-        I am an undergraduate student at the University of North Carolina
-        at Chapel Hill studying Applied Science and Human Development
-        and Family Science.
-      </p>
-
-      <p>
-        I enjoy turning physical problems into tangible solutions —
-        from mechanical mechanisms and CAD models to laser-cut and
-        3D-printed prototypes.
-      </p>
-
-      <p>
-        My work is especially driven by curiosity about how engineering
-        can interact with real human needs.
-      </p>
-
+    </article>
+<article class="case-page" data-project="bedside-laptop-holder" hidden>
+    <div class="wrap">
+      <a class="back-link" href="./#projects">&larr; Back to selected projects</a>
+      <header class="case-header"><p class="meta">UNC–CHAPEL HILL · 2026</p><h1>Foldable Bedside Laptop Holder</h1><p class="case-lead">Designed a foldable, bed-mounted laptop holder for use in constrained spaces, balancing usability, storage, and structural requirements through a compact clamping and folding mechanism.</p></header>
+      <div class="case-grid"><section class="case-story"><h2>Project details</h2><p>The project focused on a practical use scenario: supporting laptop use from a bed without taking up permanent space. The design uses a bed-mounted clamp and a foldable structure.</p></section>
+      <aside class="case-evidence"><h2>Project highlight</h2><p>Human-centered product design · Space efficiency</p></aside></div>
+      <!-- Add project photographs, research materials, diagrams, or data visualizations here. -->
+      <a class="button secondary" href="./#projects">View all projects</a>
     </div>
-
-  </section>
-
-
-  <!-- SKILLS -->
-  <section id="skills">
-
-    <h2 class="section-title">Tools & Skills</h2>
-
-    <div class="skills">
-
-      <div class="skill">Fusion 360</div>
-      <div class="skill">Onshape</div>
-      <div class="skill">CAD</div>
-      <div class="skill">3D Printing</div>
-      <div class="skill">Laser Cutting</div>
-      <div class="skill">Arduino</div>
-      <div class="skill">MATLAB</div>
-      <div class="skill">Illustrator</div>
-      <div class="skill">Rapid Prototyping</div>
-      <div class="skill">Mechanical Design</div>
-
+    </article>
+<article class="case-page" data-project="jump-rope-prosthesis" hidden>
+    <div class="wrap">
+      <a class="back-link" href="./#projects">&larr; Back to selected projects</a>
+      <header class="case-header"><p class="meta">UNC HELPING HANDS · 2026</p><h1>Jump Rope Assistive Prosthesis</h1><p class="case-lead">Designed and fabricated a 3D-printed assistive attachment using Onshape to help a child with limb difference participate in jump-rope activities.</p></header>
+      <div class="case-grid"><section class="case-story"><h2>Project details</h2><p>I contributed to the design of a prosthetic attachment for a child with a missing left hand. The design was modeled in Onshape and fabricated using 3D printing to support jump-rope participation.</p></section>
+      <aside class="case-evidence"><h2>Project highlight</h2><p>Assistive technology · Inclusive design</p></aside></div>
+      <!-- Add project photographs, research materials, diagrams, or data visualizations here. -->
+      <a class="button secondary" href="./#projects">View all projects</a>
     </div>
-
-  </section>
-
-
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-
-    <h2 class="section-title">Let's Connect</h2>
-
-    <p>
-      I'm interested in engineering design, product development,
-      prototyping, and hands-on technical opportunities.
-    </p>
-
-    <a class="button"
-       href="mailto:YOUR_EMAIL@EMAIL.COM">
-      Email Me
-    </a>
-
-  </section>
-
-
-  <footer>
-    © 2026 Lucia Jiang · Built with GitHub Pages
-  </footer>
-
-</body>
-</html>
+    </article>
+<article class="case-page" data-project="adaptive-toy-modification" hidden>
+    <div class="wrap">
+      <a class="back-link" href="./#projects">&larr; Back to selected projects</a>
+      <header class="case-header"><p class="meta">UNC CATCH · 2025</p><h1>Adaptive Toy Modification</h1><p class="case-lead">Adapted toy circuits and fabricated housings for external switches to make play more accessible for children who use wheelchairs.</p></header>
+      <div class="case-grid"><section class="case-story"><h2>Project details</h2><p>The project involved disassembling electronic toys, adapting their circuits for external switches, fabricating switch housings using 3D printing, and reassembling the toys to make them more accessible.</p></section>
+      <aside class="case-evidence"><h2>Project highlight</h2><p>Accessible play · Electronics · Prototyping</p></aside></div>
+      <!-- Add project photographs, research materials, diagrams, or data visualizations here. -->
+      <a class="button secondary" href="./#projects">View all projects</a>
+    </div>
+    </article>
+<article class="case-page" data-project="automatic-jump-rope-machine" hidden>
+    <div class="wrap">
+      <a class="back-link" href="./#projects">&larr; Back to selected projects</a>
+      <header class="case-header"><p class="meta">UNC–CHAPEL HILL · 2025</p><h1>Automatic Jump Rope Machine</h1><p class="case-lead">Motorized prototype combining Arduino-controlled motion with CAD and digital fabrication.</p></header>
+      <div class="case-grid"><section class="case-story"><h2>Project details</h2><p>The prototype used an Arduino to control motorized rope motion. The structure was designed using Fusion and Adobe Illustrator and built through 3D printing and laser cutting.</p></section>
+      <aside class="case-evidence"><h2>Project highlight</h2><p>Arduino · Mechanism design · Prototyping</p></aside></div>
+      <!-- Add project photographs, research materials, diagrams, or data visualizations here. -->
+      <a class="button secondary" href="./#projects">View all projects</a>
+    </div>
+    </article>
+<article class="case-page" data-project="automatic-pet-feeder" hidden>
+    <div class="wrap">
+      <a class="back-link" href="./#projects">&larr; Back to selected projects</a>
+      <header class="case-header"><p class="meta">UNC–CHAPEL HILL · 2026</p><h1>Automatic Pet Feeder</h1><p class="case-lead">Sensor-based feeding system using electronics, Arduino, and servo actuation.</p></header>
+      <div class="case-grid"><section class="case-story"><h2>Project details</h2><p>The system used pressure sensing to detect food levels and light sensing to distinguish daytime and nighttime conditions. A servo controlled food dispensing; the enclosure was designed in Fusion and 3D printed.</p></section>
+      <aside class="case-evidence"><h2>Project highlight</h2><p>Sensors · Electronics · Product design</p></aside></div>
+      <!-- Add project photographs, research materials, diagrams, or data visualizations here. -->
+      <a class="button secondary" href="./#projects">View all projects</a>
+    </div>
+    </article>
+</main><footer><div class="wrap">&copy; 2026 Lucia Jiang · University of North Carolina at Chapel Hill</div></footer>
+<script>
+(function () {
+  const id = new URLSearchParams(window.location.search).get('project');
+  const page = Array.from(document.querySelectorAll('[data-project]')).find(el => el.dataset.project === id);
+  if (!page) return;
+  document.getElementById('home').hidden = true;
+  document.getElementById('project-view').hidden = false;
+  page.hidden = false;
+  document.title = page.querySelector('h1').textContent + ' | Lucia Jiang';
+  document.querySelectorAll('.nav a[href^="#"]').forEach(link => {
+    const hash = link.getAttribute('href');
+    link.setAttribute('href', hash === '#' ? './' : './' + hash);
+  });
+})();
+</script>
+</body></html>
